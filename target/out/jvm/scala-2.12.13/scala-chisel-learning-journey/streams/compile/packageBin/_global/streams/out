@@ -1,0 +1,88 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/scala-chisel-learning-journey_2.12-0.1.0.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ALU.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ALU.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ALUIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ALUIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	AluControl$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/AluControl$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	AluControl.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/AluControl.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	AluOp$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/AluOp$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	AluOp.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/AluOp.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BranchControl$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/BranchControl$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BranchControl.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/BranchControl.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Config.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/Config.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlDecode$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ControlDecode$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlDecode.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ControlDecode.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlUnit$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ControlUnit$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlUnit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ControlUnit.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ISel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ISel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ISel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ISel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ImmediateGen.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ImmediateGen.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ImmediateSelect$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ImmediateSelect$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ImmediateSelect.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/ImmediateSelect.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Inst.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/main/resources/Inst.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	InstMemConfig$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/InstMemConfig$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	InstMemConfig.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/InstMemConfig.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	InstMemIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/InstMemIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	InstructionMem.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/InstructionMem.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	LM_IO_Interface_ImmdValGen.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/LM_IO_Interface_ImmdValGen.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	NSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/NSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	NSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/NSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	NextPcSelect$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/NextPcSelect$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	NextPcSelect.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/NextPcSelect.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	OperandA$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/OperandA$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	OperandA.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/OperandA.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	OperandB$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/OperandB$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	OperandB.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/OperandB.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Programcounter$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/Programcounter$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Programcounter.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/Programcounter.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	RegFileIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/RegFileIO.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	RegisterFile.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/RegisterFile.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	TypeDecode$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/TypeDecode$$anon$1.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	TypeDecode.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/classes/TypeDecode.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-2.12.13/scala-chisel-learning-journey/scala-chisel-learning-journey_2.12-0.1.0.jar[0m

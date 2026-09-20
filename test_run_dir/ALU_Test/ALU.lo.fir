@@ -1,0 +1,58 @@
+circuit ALU :
+  module ALU :
+    input clock : Clock
+    input reset : UInt<1>
+    input io_in_A : SInt<32>
+    input io_in_B : SInt<32>
+    input io_alu_Op : UInt<4>
+    output io_out : SInt<32>
+
+    node _T = eq(UInt<4>("h0"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T = add(io_in_A, io_in_B) @[ALU.scala 22:25]
+    node _io_out_T_1 = tail(_io_out_T, 1) @[ALU.scala 22:25]
+    node _io_out_T_2 = asSInt(_io_out_T_1) @[ALU.scala 22:25]
+    node _T_1 = eq(UInt<4>("h1"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_3 = sub(io_in_A, io_in_B) @[ALU.scala 26:25]
+    node _io_out_T_4 = tail(_io_out_T_3, 1) @[ALU.scala 26:25]
+    node _io_out_T_5 = asSInt(_io_out_T_4) @[ALU.scala 26:25]
+    node _T_2 = eq(UInt<4>("h2"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_6 = and(io_in_A, io_in_B) @[ALU.scala 30:25]
+    node _io_out_T_7 = asSInt(_io_out_T_6) @[ALU.scala 30:25]
+    node _T_3 = eq(UInt<4>("h3"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_8 = or(io_in_A, io_in_B) @[ALU.scala 34:25]
+    node _io_out_T_9 = asSInt(_io_out_T_8) @[ALU.scala 34:25]
+    node _T_4 = eq(UInt<4>("h4"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_10 = xor(io_in_A, io_in_B) @[ALU.scala 38:25]
+    node _io_out_T_11 = asSInt(_io_out_T_10) @[ALU.scala 38:25]
+    node _T_5 = eq(UInt<4>("h5"), io_alu_Op) @[Conditional.scala 37:30]
+    node _T_6 = lt(io_in_A, io_in_B) @[ALU.scala 42:20]
+    node _GEN_0 = mux(_T_6, asSInt(UInt<2>("h1")), asSInt(UInt<1>("h0"))) @[ALU.scala 42:31 ALU.scala 43:16 ALU.scala 45:16]
+    node _T_7 = eq(UInt<4>("h6"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_12 = asUInt(io_in_A) @[ALU.scala 50:26]
+    node _io_out_T_13 = bits(io_in_B, 4, 0) @[ALU.scala 50:43]
+    node _io_out_T_14 = dshl(_io_out_T_12, _io_out_T_13) @[ALU.scala 50:33]
+    node _io_out_T_15 = asSInt(_io_out_T_14) @[ALU.scala 50:51]
+    node _T_8 = eq(UInt<4>("h7"), io_alu_Op) @[Conditional.scala 37:30]
+    node _T_9 = asUInt(io_in_A) @[ALU.scala 54:20]
+    node _T_10 = asUInt(io_in_B) @[ALU.scala 54:37]
+    node _T_11 = lt(_T_9, _T_10) @[ALU.scala 54:27]
+    node _GEN_1 = mux(_T_11, asSInt(UInt<2>("h1")), asSInt(UInt<1>("h0"))) @[ALU.scala 54:45 ALU.scala 55:16 ALU.scala 57:16]
+    node _T_12 = eq(UInt<4>("h8"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_16 = asUInt(io_in_A) @[ALU.scala 62:26]
+    node _io_out_T_17 = bits(io_in_B, 4, 0) @[ALU.scala 62:43]
+    node _io_out_T_18 = dshr(_io_out_T_16, _io_out_T_17) @[ALU.scala 62:33]
+    node _io_out_T_19 = asSInt(_io_out_T_18) @[ALU.scala 62:51]
+    node _T_13 = eq(UInt<4>("h9"), io_alu_Op) @[Conditional.scala 37:30]
+    node _io_out_T_20 = bits(io_in_B, 4, 0) @[ALU.scala 66:35]
+    node _io_out_T_21 = dshr(io_in_A, _io_out_T_20) @[ALU.scala 66:25]
+    node _GEN_2 = mux(_T_13, _io_out_T_21, asSInt(UInt<1>("h0"))) @[Conditional.scala 39:67 ALU.scala 66:14 ALU.scala 17:10]
+    node _GEN_3 = mux(_T_12, _io_out_T_19, _GEN_2) @[Conditional.scala 39:67 ALU.scala 62:14]
+    node _GEN_4 = mux(_T_8, _GEN_1, _GEN_3) @[Conditional.scala 39:67]
+    node _GEN_5 = mux(_T_7, _io_out_T_15, _GEN_4) @[Conditional.scala 39:67 ALU.scala 50:14]
+    node _GEN_6 = mux(_T_5, _GEN_0, _GEN_5) @[Conditional.scala 39:67]
+    node _GEN_7 = mux(_T_4, _io_out_T_11, _GEN_6) @[Conditional.scala 39:67 ALU.scala 38:14]
+    node _GEN_8 = mux(_T_3, _io_out_T_9, _GEN_7) @[Conditional.scala 39:67 ALU.scala 34:14]
+    node _GEN_9 = mux(_T_2, _io_out_T_7, _GEN_8) @[Conditional.scala 39:67 ALU.scala 30:14]
+    node _GEN_10 = mux(_T_1, _io_out_T_5, _GEN_9) @[Conditional.scala 39:67 ALU.scala 26:14]
+    node _GEN_11 = mux(_T, _io_out_T_2, _GEN_10) @[Conditional.scala 40:58 ALU.scala 22:14]
+    io_out <= asSInt(bits(_GEN_11, 31, 0))

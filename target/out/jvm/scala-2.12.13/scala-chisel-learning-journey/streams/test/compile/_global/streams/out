@@ -1,0 +1,4 @@
+[0m[[0m[31merror[0m] [0m[0m/home/hawkeye/Documents/Hawkeye Merl/src/test/scala/RegisterFiletest.scala:13:7: ImmediateGentest is already defined as class ImmediateGentest[0m
+[0m[[0m[31merror[0m] [0m[0mclass ImmediateGentest extends FreeSpec with ChiselScalatestTester {[0m
+[0m[[0m[31merror[0m] [0m[0m      ^[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

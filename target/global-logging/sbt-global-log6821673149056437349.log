@@ -1,0 +1,36 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(sbtStashOnFailure, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(sbtMapExec 69d3b877-ec8d-4dcf-9365-66b0a73bfee4 __6b65b1b9-aaf5-4cd1-a68a-93b1e102cd76, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(test, Some(__6b65b1b9-aaf5-4cd1-a68a-93b1e102cd76), Some(CommandSource(network-1)))[0m
+[0m[[0m[0mdebug[0m] [0m[0munmatched Processing event for requestId Some(__6b65b1b9-aaf5-4cd1-a68a-93b1e102cd76): None[0m
+[0m[[0m[0mdebug[0m] [0m[0mEvaluating tasks: Test / test[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning task... Cancel: Signal, check cycles: false, forcegc: true[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/taskStart, {"taskId":{"id":"117","parents":[]},"eventTime":1788947622243,"message":"Compiling root","dataKind":"compile-task","data":{"target":{"uri":"file:/home/hawkeye/Documents/Hawkeye%20Merl/#root/Compile"}}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/taskFinish, {"taskId":{"id":"117","parents":[]},"eventTime":1788947622255,"message":"Compiled root","status":1,"dataKind":"compile-report","data":{"target":{"uri":"file:/home/hawkeye/Documents/Hawkeye%20Merl/#root/Compile"},"errors":0,"warnings":0,"time":12,"noOp":true}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/taskStart, {"taskId":{"id":"118","parents":[]},"eventTime":1788947622280,"message":"Compiling root-test","dataKind":"compile-task","data":{"target":{"uri":"file:/home/hawkeye/Documents/Hawkeye%20Merl/#root/Test"}}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/publishDiagnostics, {"textDocument":{"uri":"file:///home/hawkeye/Documents/Hawkeye%20Merl/src/test/scala/ALUtest.scala"},"buildTarget":{"uri":"file:/home/hawkeye/Documents/Hawkeye%20Merl/#root/Test"},"diagnostics":[{"range":{"start":{"line":32,"character":45},"end":{"line":32,"character":47}},"severity":2,"source":"sbt","message":"method >> in class Int is deprecated (since 2.12.7): shifting a value by a `Long` argument is deprecated (except when the value is a `Long`).\nCall `toInt` on the argument to maintain the current behavior and avoid the deprecation warning.","relatedInformation":[]}],"reset":true})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/taskFinish, {"taskId":{"id":"118","parents":[]},"eventTime":1788947622288,"message":"Compiled root-test","status":1,"dataKind":"compile-report","data":{"target":{"uri":"file:/home/hawkeye/Documents/Hawkeye%20Merl/#root/Test"},"errors":0,"warnings":1,"time":8,"noOp":true}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 15c742ec-463f-41a0-acab-bd5c40fa8f96, sbt/terminalPropertiesQuery, ""})[0m
+[0m[[0m[0minfo[0m] [0m[0mPassed: Total 0, Failed 0, Errors 0, Passed 0[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/logMessage, {"type":3,"message":"Passed: Total 0, Failed 0, Errors 0, Passed 0"})[0m
+[0m[[0m[0minfo[0m] [0m[0mNo tests to run for Test / testQuick[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, build/logMessage, {"type":3,"message":"No tests to run for Test / testQuick"})[0m
+[0m[[0m[32msuccess[0m] [0m[0melapsed time: 0 s, cache 100%, 28 disk cache hits[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(sbtCompleteExec 69d3b877-ec8d-4dcf-9365-66b0a73bfee4, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(resumeFromFailure, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(sbtPopOnFailure, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(sbtReportResult 69d3b877-ec8d-4dcf-9365-66b0a73bfee4, Some(69d3b877-ec8d-4dcf-9365-66b0a73bfee4), Some(CommandSource(network-1)))[0m
+[0m[[0m[0mdebug[0m] [0m[0munmatched Processing event for requestId Some(69d3b877-ec8d-4dcf-9365-66b0a73bfee4): None[0m
+[0m[[0m[0mdebug[0m] [0m[0munmatched json response for requestId Some(69d3b877-ec8d-4dcf-9365-66b0a73bfee4): {"status":"Done","channelName":"network-1","execId":"69d3b877-ec8d-4dcf-9365-66b0a73bfee4","commandQueue":["shell"],"exitCode":0}[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(shell, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 20758548-87b6-4e87-9342-165e2e76c33e, sbt/getTerminalAttributes, {}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 08a136fb-3221-4001-936d-01cbe0f29acd, sbt/terminalSetRawMode, {"toggle":true}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c002d43e-1a5d-4eea-aa3c-f1c001c815a6, sbt/getTerminalAttributes, {}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m

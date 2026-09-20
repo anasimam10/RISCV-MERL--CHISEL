@@ -1,0 +1,7 @@
+[0m[[0m[31merror[0m] [0m[0m/home/hawkeye/Documents/Hawkeye Merl/src/test/scala/Hawkeye/TopTestFib.scala:1:1: empty quoted identifier[0m
+[0m[[0m[31merror[0m] [0m[0m```scala[0m
+[0m[[0m[31merror[0m] [0m[0m^[0m
+[0m[[0m[31merror[0m] [0m[0m/home/hawkeye/Documents/Hawkeye Merl/src/test/scala/Hawkeye/TopTestFib.scala:1:3: unclosed quoted identifier[0m
+[0m[[0m[31merror[0m] [0m[0m```scala[0m
+[0m[[0m[31merror[0m] [0m[0m  ^[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

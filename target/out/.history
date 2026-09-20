@@ -1,0 +1,58 @@
+1788941342383:testOnly PCtest
+1788942584027:test
+1788943061901:testOnly InstructionMemtest
+1788944454585:testOnly ALUtest
+1788944510937:testOnly BranchControltest
+1788945236498:testOnly AluControltest
+1788945366564:testOnly BranchControltest
+1788945491418:testOnly AluControltest
+1788945587814:testOnly InstructionMemtest
+1788945686887:testOnly AluControltest
+1788945696333:testOnly InstructionMemtest
+1788945785293:testOnly AluControltest
+1788945800826:testOnly BranchControltest
+1788946039496:testOnly ControlDecodetest
+1788946200241:testOnly ControlUnittest
+1788946285456:testOnly ImmediateGentest
+1788946370644:testOnly RegisterFiletest
+1788946723426:testOnly TypeDecodetest
+1788946879936:test
+1788947973315:testOnly PCtest
+1788947984258:test
+1788947993492:sbt test
+1788947996493:test
+1788948144476:testOnly TypeDecodetest
+1788948161269:test
+1788948253635:[200~sbt clean test
+1788948260855:sbt clean test
+1788948265919:sbt clean
+1788948307865:sbt clean test:compile
+1788948324990:sbtRebootNetwork
+1788948366443:clean
+1788948370317:test
+1788948417588:clean
+1788948431327:test
+1788948440175:testQuick
+1788948476841:test
+1788948551989:testOnly *
+1789056850298:testOnly Top
+1789056863647:testOnly Toptest
+1789057929153:testOnly Hawkeye. Toptest
+1789069586345:testOnly Top
+1789069591295:testOnly Toptest
+1789070293817:clean
+1789070299127:compile
+1789070328547:testOnly Hawkeye.TopTest
+1789070579365:testOnly *
+1789070714059:testOnly TopTest
+1789070726975:testOnly Hawkey.TopTest
+1789070736529:testOnly Hawkeye.TopTest
+1789071534112:testOnly Hawkeye.Toptest
+1789071593598:testOnly Hawkeye.TopTest
+1789905463121:testOnly TopTest
+1789905737368:testOnly Hawkeye.TopTest
+1789906690296:testOnly Hawkeye.TopTestAll
+1789907196971:printf '010001EF\\n' > src/test/resources/jal.txt
+1789907280861:exit
+1789907357312:testOnly Hawkeye.TopTestAll
+1789909572759:testOnly Hawkeye.TopTestFib

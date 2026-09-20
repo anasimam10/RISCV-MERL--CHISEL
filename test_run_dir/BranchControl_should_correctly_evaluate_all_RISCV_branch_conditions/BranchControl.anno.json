@@ -1,0 +1,24 @@
+[
+  {
+    "class":"firrtl.stage.FirrtlFileAnnotation",
+    "file":"test_run_dir/BranchControl_should_correctly_evaluate_all_RISCV_branch_conditions/BranchControl.lo.fir"
+  },
+  {
+    "class":"firrtl.transforms.CombinationalPath",
+    "sink":"~BranchControl|BranchControl>io_taken",
+    "sources":[
+      "~BranchControl|BranchControl>io_enable",
+      "~BranchControl|BranchControl>io_f3",
+      "~BranchControl|BranchControl>io_a",
+      "~BranchControl|BranchControl>io_b"
+    ]
+  },
+  {
+    "class":"firrtl.EmitCircuitAnnotation",
+    "emitter":"firrtl.LowFirrtlEmitter"
+  },
+  {
+    "class":"firrtl.transforms.BlackBoxTargetDirAnno",
+    "targetDir":"test_run_dir/BranchControl_should_correctly_evaluate_all_RISCV_branch_conditions"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "class":"firrtl.stage.FirrtlFileAnnotation",
+    "file":"test_run_dir/InstMem_should_fetch_instructions_correctly_from_the_file/InstructionMem.lo.fir"
+  },
+  {
+    "class":"firrtl.transforms.CombinationalPath",
+    "sink":"~InstructionMem|InstructionMem>io_inst",
+    "sources":[
+      "~InstructionMem|InstructionMem>io_addr"
+    ]
+  },
+  {
+    "class":"firrtl.EmitCircuitAnnotation",
+    "emitter":"firrtl.LowFirrtlEmitter"
+  },
+  {
+    "class":"firrtl.annotations.LoadMemoryAnnotation",
+    "target":"InstructionMem.InstructionMem.imem",
+    "fileName":"src/main/resources/Inst.txt",
+    "hexOrBinary":"h",
+    "originalMemoryNameOpt":"imem"
+  },
+  {
+    "class":"firrtl.transforms.BlackBoxTargetDirAnno",
+    "targetDir":"test_run_dir/InstMem_should_fetch_instructions_correctly_from_the_file"
+  }
+]

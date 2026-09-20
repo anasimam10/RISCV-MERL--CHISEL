@@ -1,0 +1,32 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/scala-chisel-learning-journey_2.12-0.1.0-tests.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ALUtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ALUtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	AluControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/AluControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	BranchControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/BranchControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ControlDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ControlUnittest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ControlUnittest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ImmediateGentest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/ImmediateGentest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	InstructionMemtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/InstructionMemtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	PCtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/PCtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	RegisterFiletest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/RegisterFiletest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	TypeDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/scala-chisel-learning-journey/test-classes/TypeDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-2.12.13/scala-chisel-learning-journey/scala-chisel-learning-journey_2.12-0.1.0-tests.jar[0m

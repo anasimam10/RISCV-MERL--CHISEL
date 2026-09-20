@@ -1,0 +1,208 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(__stopWatch network-1, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(shell, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f360f88b-596d-47fd-9170-6f6c04bdc140, sbt/terminalPropertiesQuery, ""})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, e4f5f178-87bd-4b99-89c3-fcac87a57fc9, sbt/terminalCapabilities, {"numeric":"max_colors"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0765c7c5-97f4-4332-8d6b-f409b7354e13, sbt/terminalCapabilities, {"string":"key_a1"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c1dbaaea-4570-49d8-97ce-fe71245c5967, sbt/terminalCapabilities, {"string":"key_a3"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b827035e-16b4-4f3b-8597-f4d4cc99a63f, sbt/terminalCapabilities, {"string":"key_b2"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4bc84bb8-fd98-4c0d-aec6-cd95a9346779, sbt/terminalCapabilities, {"string":"key_backspace"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f2c65c0a-88a1-42fc-88e7-2c7a22f86e2a, sbt/terminalCapabilities, {"string":"key_beg"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 5e2ba85a-f990-4dc6-8ea3-c5596ce0bfb9, sbt/terminalCapabilities, {"string":"key_btab"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4e686acb-e7bb-46df-9d8d-0c0ce8ca8013, sbt/terminalCapabilities, {"string":"key_c1"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4a4c8831-724b-44ea-837c-60a2a80e48e6, sbt/terminalCapabilities, {"string":"key_c3"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 334b3af4-e2ea-4fbf-ab9b-f2dd63ee99fb, sbt/terminalCapabilities, {"string":"key_cancel"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 82c94211-370c-4570-97d3-f001769652f6, sbt/terminalCapabilities, {"string":"key_catab"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 14df1baa-649d-4f34-a701-d84122609aa6, sbt/terminalCapabilities, {"string":"key_clear"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7e2911bf-1289-4ce8-a77b-3347c0c1a866, sbt/terminalCapabilities, {"string":"key_close"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c10f4dc5-e240-481e-b80e-bfa26014decd, sbt/terminalCapabilities, {"string":"key_command"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a233139f-42ac-4836-acf0-121252dda8ec, sbt/terminalCapabilities, {"string":"key_copy"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f748e03f-ef41-4a91-9383-5106e3c13037, sbt/terminalCapabilities, {"string":"key_create"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a18e5669-8041-4f71-bfa8-be0b986dc960, sbt/terminalCapabilities, {"string":"key_ctab"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a0b1541b-952a-4a04-85c2-72f35284b209, sbt/terminalCapabilities, {"string":"key_dc"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 3ee487e6-f77c-4959-a968-41ba64935fd5, sbt/terminalCapabilities, {"string":"key_dl"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 201e5f17-0b65-4926-9246-404d653c3958, sbt/terminalCapabilities, {"string":"key_down"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, cdc94ca1-d75b-4df0-9170-49ac363f1f44, sbt/terminalCapabilities, {"string":"key_eic"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, e8675faa-d452-4212-9e64-fbd70a2b1eb8, sbt/terminalCapabilities, {"string":"key_end"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ce40cdc4-7f95-4555-9b30-7a9dfad1a422, sbt/terminalCapabilities, {"string":"key_enter"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ad304c15-013e-42d2-88e7-2773c76f8254, sbt/terminalCapabilities, {"string":"key_eol"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 258e34f8-2692-4b78-9ce2-0acd340ccbec, sbt/terminalCapabilities, {"string":"key_eos"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c41e0141-fb75-4cc8-be82-80b29205d975, sbt/terminalCapabilities, {"string":"key_exit"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 925e6ed6-dc32-44d7-84ef-216d4078d340, sbt/terminalCapabilities, {"string":"key_f0"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 9ede2628-2662-4bb3-bf81-f22944c96c47, sbt/terminalCapabilities, {"string":"key_f1"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 2be4b050-63be-4cee-805a-695e0b5eb4d9, sbt/terminalCapabilities, {"string":"key_f10"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 893feee5-b90d-4d23-b36e-29241825ee3f, sbt/terminalCapabilities, {"string":"key_f11"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 15ff4962-350c-4726-87a7-70c6c487f084, sbt/terminalCapabilities, {"string":"key_f12"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8bf8af8f-2f2a-47c8-a2fa-f08b2f119b77, sbt/terminalCapabilities, {"string":"key_f13"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8138fe77-7361-44ec-9d5d-4a8fdb79164d, sbt/terminalCapabilities, {"string":"key_f14"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 75d94b21-dc34-4408-b348-828fdaa37a5f, sbt/terminalCapabilities, {"string":"key_f15"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, d65f5fdd-2f3e-4f13-b110-1d6f8de52016, sbt/terminalCapabilities, {"string":"key_f16"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ccefb50d-8742-452c-97df-7aaf3a21b1b5, sbt/terminalCapabilities, {"string":"key_f17"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b622e576-c622-405a-ad99-55905d397eae, sbt/terminalCapabilities, {"string":"key_f18"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ae1265d9-1f17-4b43-9f0d-44fd94d534dc, sbt/terminalCapabilities, {"string":"key_f19"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 5f66ca0c-fd17-4505-8075-b96357012a9a, sbt/terminalCapabilities, {"string":"key_f2"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0dffd672-7f41-41bf-bf0f-0bad30fbd593, sbt/terminalCapabilities, {"string":"key_f20"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 41292972-f180-45ee-88ee-5280d9d3036c, sbt/terminalCapabilities, {"string":"key_f21"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 2f8efa2d-cd83-4bc7-91a4-568d368397ed, sbt/terminalCapabilities, {"string":"key_f22"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 3495e197-1b9a-459e-9a56-6b38812771dd, sbt/terminalCapabilities, {"string":"key_f23"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 585b90c8-36d5-4534-9228-7003f2ef2cc9, sbt/terminalCapabilities, {"string":"key_f24"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, eb44b156-10f8-424e-9815-86c4d1f7b455, sbt/terminalCapabilities, {"string":"key_f25"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ccc33a25-f178-475d-a76c-6cc826b3dd0f, sbt/terminalCapabilities, {"string":"key_f26"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c2124e13-b8cf-467c-a5a6-7e4c9167e0fa, sbt/terminalCapabilities, {"string":"key_f27"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 6375bd1b-d829-4f1f-a1f6-98f778f2ca5e, sbt/terminalCapabilities, {"string":"key_f28"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, fb5100b0-66fc-44a4-9314-d7589694edec, sbt/terminalCapabilities, {"string":"key_f29"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 2ecd71e8-9c38-48ed-a0da-91e8bfa37e80, sbt/terminalCapabilities, {"string":"key_f3"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 51fcc37b-0b59-4193-877f-f9543834ce5d, sbt/terminalCapabilities, {"string":"key_f30"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 52e846b4-6260-4d58-a2f1-86319aee3bcb, sbt/terminalCapabilities, {"string":"key_f31"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 13cb383e-5611-40ba-bc5d-2bf6e352bf77, sbt/terminalCapabilities, {"string":"key_f32"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a12fb5ca-6f3c-48fc-b2d0-ae034de0b99a, sbt/terminalCapabilities, {"string":"key_f33"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7c9f49bc-908a-4fb4-8caf-ecb7e3c87aed, sbt/terminalCapabilities, {"string":"key_f34"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f0c1e67e-6de0-4743-a771-5e838d592d23, sbt/terminalCapabilities, {"string":"key_f35"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, fe094a5c-cd7c-44d6-b615-2ef159d71d5c, sbt/terminalCapabilities, {"string":"key_f36"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, d65372ee-2f1d-454f-a1ce-f75719f76d7f, sbt/terminalCapabilities, {"string":"key_f37"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 26485f79-30c5-4ad9-a2bf-7d6c4c863d7d, sbt/terminalCapabilities, {"string":"key_f38"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, bbb8920a-fb94-414b-9f94-d0e9ce9d7639, sbt/terminalCapabilities, {"string":"key_f39"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 5b2e6227-d52c-42c7-b069-ff0baa4e9579, sbt/terminalCapabilities, {"string":"key_f4"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 6ec33c65-6169-4775-bb03-af1b94c2bcba, sbt/terminalCapabilities, {"string":"key_f40"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 6f8bd6c8-d233-4898-997d-4206286af6ad, sbt/terminalCapabilities, {"string":"key_f41"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 14bffa57-5b38-4679-b7c3-e32910a71b49, sbt/terminalCapabilities, {"string":"key_f42"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 87f36718-ec8c-4077-88e5-25ff553bb4f6, sbt/terminalCapabilities, {"string":"key_f43"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 082f31a9-96fc-4743-a198-dd15fc0cbdc2, sbt/terminalCapabilities, {"string":"key_f44"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, e8d36957-0716-43cc-b671-dfb5339de7ed, sbt/terminalCapabilities, {"string":"key_f45"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 3bbac633-d458-4c9b-b653-19b9a3a86064, sbt/terminalCapabilities, {"string":"key_f46"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0391f2b8-1892-4be8-8555-3ab8d195ee28, sbt/terminalCapabilities, {"string":"key_f47"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a05dad06-d189-4701-a095-56f011acd39b, sbt/terminalCapabilities, {"string":"key_f48"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4dfc8b0d-5e93-4d7a-82b1-5bca5bb7c080, sbt/terminalCapabilities, {"string":"key_f49"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 3e6c407e-b8ff-4e52-98c2-37313b1a0632, sbt/terminalCapabilities, {"string":"key_f5"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c798f453-febf-42ee-89f9-059de7bdf39d, sbt/terminalCapabilities, {"string":"key_f50"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 1fa19ace-555b-4e6e-b579-74ccaf8cf2b8, sbt/terminalCapabilities, {"string":"key_f51"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 85aadc88-35a8-42d4-b0c2-0bcf20baae7d, sbt/terminalCapabilities, {"string":"key_f52"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4fe00e14-5f05-41e8-bcaa-72ae66a37b9f, sbt/terminalCapabilities, {"string":"key_f53"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b158459e-7a69-4126-8854-f9431578e9df, sbt/terminalCapabilities, {"string":"key_f54"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ff485aba-c223-4c95-bc2e-c6950091fdf7, sbt/terminalCapabilities, {"string":"key_f55"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 07c6a06f-eb23-4ac9-b820-8b66b45c496c, sbt/terminalCapabilities, {"string":"key_f56"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4ff359ff-6fe1-42e1-ae63-298705ac237b, sbt/terminalCapabilities, {"string":"key_f57"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 91b601f8-8ff5-4314-8a09-e63f0892c71f, sbt/terminalCapabilities, {"string":"key_f58"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, d79ae212-3f70-4b1e-88f9-a0d50b29f791, sbt/terminalCapabilities, {"string":"key_f59"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 38952bad-e9dd-4c50-bfdf-38a9fa34e56b, sbt/terminalCapabilities, {"string":"key_f6"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 2559a776-069c-4d7c-8ef1-58002c4beb03, sbt/terminalCapabilities, {"string":"key_f60"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 9e2e6efd-11b9-466f-a2b9-b6c8122b6acc, sbt/terminalCapabilities, {"string":"key_f61"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 649fb6c2-cf73-4fc1-bc66-058b4c6d0836, sbt/terminalCapabilities, {"string":"key_f62"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7be63822-1a97-4d10-9b7b-cc02232f9b68, sbt/terminalCapabilities, {"string":"key_f63"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4b4337dc-14ae-437d-aa40-cc64c0d8a473, sbt/terminalCapabilities, {"string":"key_f7"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, e7ab7e91-39f6-4750-bf4e-07ef7e4c5635, sbt/terminalCapabilities, {"string":"key_f8"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, e440df92-80e3-4e08-aae5-20daf9f410da, sbt/terminalCapabilities, {"string":"key_f9"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 050ec996-8bf1-47a9-866b-e808b89c876d, sbt/terminalCapabilities, {"string":"key_find"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, dd4e1f79-376f-4e1e-b200-168b17df4230, sbt/terminalCapabilities, {"string":"key_help"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, cdb7396e-79c1-426c-851a-d489661cfc0e, sbt/terminalCapabilities, {"string":"key_home"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 75acca47-7d62-4589-b21f-e256bf7a6e9d, sbt/terminalCapabilities, {"string":"key_ic"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 88367b10-02f3-4391-90ee-d96d7028cf55, sbt/terminalCapabilities, {"string":"key_il"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 666454dd-549a-4e69-a93b-315fa00d98dd, sbt/terminalCapabilities, {"string":"key_left"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 1a06e7e8-135a-468f-9582-e2362c02e5f3, sbt/terminalCapabilities, {"string":"key_ll"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c419b5ad-ef88-4d21-8808-f89a788a1907, sbt/terminalCapabilities, {"string":"key_mark"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0e3d9b16-3a18-4965-91de-87cc8991a254, sbt/terminalCapabilities, {"string":"key_message"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7e53a291-9273-4e37-941c-252d611c6f2a, sbt/terminalCapabilities, {"string":"key_move"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 84b6aca4-5bdb-4a92-b768-b295dd8784f6, sbt/terminalCapabilities, {"string":"key_next"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 052ce510-8116-436d-829f-063a799a643f, sbt/terminalCapabilities, {"string":"key_npage"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a34d9ec0-6012-4d02-b0e6-34fe96860786, sbt/terminalCapabilities, {"string":"key_open"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 04a9c938-bad4-4810-bade-7a2c164b1d39, sbt/terminalCapabilities, {"string":"key_options"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, a0ceec4f-825f-43ad-98d9-d16d01f5cf2a, sbt/terminalCapabilities, {"string":"key_ppage"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 626afd83-9a0a-4cb8-a6e2-6c4dc0d84a43, sbt/terminalCapabilities, {"string":"key_previous"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f7d4a797-b5e0-4596-b012-10263f320eda, sbt/terminalCapabilities, {"string":"key_print"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8d2b075d-c025-4090-80f3-c5d3fc41abbf, sbt/terminalCapabilities, {"string":"key_redo"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 34c02377-381a-4850-bc74-28623323281a, sbt/terminalCapabilities, {"string":"key_reference"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, fc3e75c8-af54-498e-9117-f61fe68ca544, sbt/terminalCapabilities, {"string":"key_refresh"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 17886b84-23d2-4251-9a7d-b01d81b6f302, sbt/terminalCapabilities, {"string":"key_replace"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b6be76fe-ad80-46ae-9cc9-9b2b767c0dae, sbt/terminalCapabilities, {"string":"key_restart"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 688f5c10-8f5b-4476-a814-8e5627373e0f, sbt/terminalCapabilities, {"string":"key_resume"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 570f625d-b8aa-4293-a475-114d05ec17ea, sbt/terminalCapabilities, {"string":"key_right"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 161aae59-ef60-4ad7-9a46-30e69f6bc294, sbt/terminalCapabilities, {"string":"key_save"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b1c625ce-eecb-4846-bfa8-e3972d545a9f, sbt/terminalCapabilities, {"string":"key_sbeg"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f519f149-bf58-4a2d-8051-418463c2c45f, sbt/terminalCapabilities, {"string":"key_scancel"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7e7512e4-5240-4968-9f6b-ab43bd7d9b38, sbt/terminalCapabilities, {"string":"key_scommand"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 980c20de-1e56-4f77-be9d-6643c94d21ed, sbt/terminalCapabilities, {"string":"key_scopy"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, cec1eaf3-e337-453b-900b-47b43a93a911, sbt/terminalCapabilities, {"string":"key_screate"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ee579111-084e-423a-b5a2-f6ed2e41b3ad, sbt/terminalCapabilities, {"string":"key_sdc"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7eae43ab-97c2-4939-a6cc-ffbf2253f26f, sbt/terminalCapabilities, {"string":"key_sdl"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 77b9cc26-5d3b-487a-8984-69c11401b277, sbt/terminalCapabilities, {"string":"key_select"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b56b6226-54e3-453a-8115-3da3ba0ba2b6, sbt/terminalCapabilities, {"string":"key_send"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 21f4fc88-e212-43dc-9bca-9935c721969d, sbt/terminalCapabilities, {"string":"key_seol"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 87b6ab8d-7a9e-422b-8eb4-eff178075339, sbt/terminalCapabilities, {"string":"key_sexit"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 96ed4490-3861-4170-9dee-63b7a869f710, sbt/terminalCapabilities, {"string":"key_sf"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 527a62b0-9634-4245-b56a-0349bf40ffb8, sbt/terminalCapabilities, {"string":"key_sfind"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 5892604e-6646-41b4-906a-51056792eef9, sbt/terminalCapabilities, {"string":"key_shelp"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 058bea97-c933-451d-aeac-05c689dd104f, sbt/terminalCapabilities, {"string":"key_shome"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 31339a2d-9f3d-4284-a05f-ae152c54a1c2, sbt/terminalCapabilities, {"string":"key_sic"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 1a91945a-c0cf-4d8b-af3b-46bde1b4ba67, sbt/terminalCapabilities, {"string":"key_sleft"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0aaba08c-d85e-45e7-a1ce-2d899cf37a61, sbt/terminalCapabilities, {"string":"key_smessage"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 6a485881-0cab-4d8c-8cc5-dfe70a3f63a3, sbt/terminalCapabilities, {"string":"key_smove"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 086f3ea8-bff3-4a3a-9549-378ada473b9b, sbt/terminalCapabilities, {"string":"key_snext"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, edabcf43-f87d-43be-add6-57e6362db867, sbt/terminalCapabilities, {"string":"key_soptions"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8f9f1667-cd85-4242-81fc-d7a29fdda95f, sbt/terminalCapabilities, {"string":"key_sprevious"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b72639cf-f6eb-491c-990b-f7a118182956, sbt/terminalCapabilities, {"string":"key_sprint"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 45e8bc9b-8f6b-47b5-bb5f-baf07b109d92, sbt/terminalCapabilities, {"string":"key_sr"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8774fad8-294a-4a4e-8e7a-25ee36de1c07, sbt/terminalCapabilities, {"string":"key_sredo"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c66183bb-f1f7-4223-aed2-e99a4038aed5, sbt/terminalCapabilities, {"string":"key_sreplace"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, cc6f83a8-67ec-490f-a7bf-2ecc423f4e6d, sbt/terminalCapabilities, {"string":"key_sright"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8ef1acc0-723e-494d-9154-b6fed516bb05, sbt/terminalCapabilities, {"string":"key_srsume"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 8e2a02eb-d5c3-43fb-887b-72dc3d3dee8d, sbt/terminalCapabilities, {"string":"key_ssave"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 90a448fe-502f-4632-8c19-5f6c958c4e28, sbt/terminalCapabilities, {"string":"key_ssuspend"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, bcb56235-59a7-47aa-99d3-27ea1c9aa1c6, sbt/terminalCapabilities, {"string":"key_stab"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 55dce03a-306f-4e7e-a43c-38f7fb7e3d31, sbt/terminalCapabilities, {"string":"key_sundo"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, f3a037b6-873f-4cee-a1dc-474bfa48ea1a, sbt/terminalCapabilities, {"string":"key_suspend"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 300bfc9e-6d5d-4726-a53d-a23dea0a7762, sbt/terminalCapabilities, {"string":"key_undo"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 7ad758a5-9b36-40d1-a42b-572524af3177, sbt/terminalCapabilities, {"string":"key_up"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 951edabd-2cf8-4285-a3de-8a0da5a5383b, sbt/terminalCapabilities, {"string":"key_mouse"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 597c2b1d-d3a3-47ad-88dc-ab52748b2a7d, sbt/terminalCapabilities, {"string":"back_tab"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 71e85c1c-f94a-4dd3-956c-935f13e2e3f3, sbt/getTerminalAttributes, {}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, d1c4a8c9-4963-4abe-b10d-02a529e95e92, sbt/terminalCapabilities, {"string":"enter_alt_charset_mode"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c73baea2-01dd-419e-9c2a-72fd9f313606, sbt/terminalCapabilities, {"string":"exit_alt_charset_mode"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 4c03e42f-2a8a-4876-b681-96f407270cf8, sbt/terminalCapabilities, {"string":"insert_line"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 3c23df15-cf85-4d8a-9e98-1f20a7bb3ce5, sbt/terminalCapabilities, {"string":"delete_line"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, b6f1c93d-9200-478f-8255-fbad698d0c79, sbt/terminalCapabilities, {"boolean":"auto_right_margin"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ed70339b-7a92-4b77-820c-6149f65c1cca, sbt/terminalCapabilities, {"boolean":"eat_newline_glitch"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 39b6f96e-410c-4359-9079-65f74dd2c8f5, sbt/terminalCapabilities, {"string":"cursor_down"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 0e8a9f8a-a54e-46bc-b8ec-1280464630c7, sbt/terminalSetRawMode, {"toggle":true}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, bc20b469-e4c5-4ecd-8aa7-a0036ddff80c, sbt/getTerminalAttributes, {}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, c1e54ee6-12ae-4c6c-ab9c-4345d4afe383, sbt/terminalCapabilities, {"string":"keypad_xmit"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 6e4c080d-65c2-4639-9ecc-4a446143c7b2, sbt/terminalCapabilities, {"string":"parm_left_cursor"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 204b6d80-cdff-4bc9-8a93-c2cc57c6503b, sbt/terminalCapabilities, {"string":"cursor_left"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, ad02747d-9565-446b-b978-c5367151a3a6, sbt/terminalCapabilities, {"string":"clr_eol"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcRequest: JsonRpcRequestMessage(2.0, 1fb398d1-898c-49f8-a435-ce3993646ca3, sbt/terminalCapabilities, {"string":"bell"}})[0m
+[0m[[0m[0mdebug[0m] [0m[0mjsonRpcNotify: JsonRpcNotificationMessage(2.0, sbt/readSystemIn, "")[0m

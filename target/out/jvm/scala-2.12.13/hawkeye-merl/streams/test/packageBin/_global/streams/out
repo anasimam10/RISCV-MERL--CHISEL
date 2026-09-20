@@ -1,0 +1,48 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/hawkeye-merl_2.12-0.1.0-tests.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ALUtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ALUtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ASel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ASel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/AluControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/AluControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/BSel$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/BSel.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/BranchControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/BranchControltest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ControlDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ControlDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ControlUnittest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ControlUnittest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/ImmediateGentest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/ImmediateGentest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/InstructionMemtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/InstructionMemtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/PCtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/PCtest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/RegisterFiletest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/RegisterFiletest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/TopTestAll.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/TopTestAll.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/TopTestAlu.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/TopTestAlu.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/TopTestFib.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/TopTestFib.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Hawkeye/TypeDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/target/out/jvm/scala-2.12.13/hawkeye-merl/test-classes/Hawkeye/TypeDecodetest.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	alltypes.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/test/resources/alltypes.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	bgeu.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/test/resources/bgeu.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	fibonacci.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/test/resources/fibonacci.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	jal.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/test/resources/jal.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	program.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/hawkeye/Documents/Hawkeye Merl/src/test/resources/program.txt[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-2.12.13/hawkeye-merl/hawkeye-merl_2.12-0.1.0-tests.jar[0m
