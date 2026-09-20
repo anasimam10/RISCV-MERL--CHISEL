@@ -2,6 +2,8 @@
 
 A single-cycle RISC-V (RV32I subset) processor core implemented in Chisel (Scala).
 
+This project was developed as part of the hands-on, research-driven digital design and computer architecture curriculum offered at the **Micro Electronics Research Lab (MERL) at UIT University (UITU)**, under the instruction and mentorship of **Sir Talha Ahmed**. The course's practical, research-oriented methodology provided essential foundational knowledge for designing, implementing, and verifying this processor core.
+
 The processor executes instructions in a single clock cycle, featuring Harvard-style separated instruction and data memories, immediate generation, a 32-entry register file, branch evaluation, and a 10-operation arithmetic logic unit (ALU).
 
 ---
@@ -10,9 +12,13 @@ The processor executes instructions in a single clock cycle, featuring Harvard-s
 
 Hawkeye Merl implements a classic single-cycle microarchitecture. Instruction fetch, instruction decode, register fetch, ALU execution, data memory access, and register write-back all execute combinationally within one clock cycle. The program counter is updated on each rising clock edge.
 
-### Block Diagram
-![alt text](<RISCV Logisim.png>)
+### Datapath Schematic
 
+![Hawkeye Merl RISC-V Datapath Schematic](<RISCV Logisim.png>)
+
+### Block Diagram
+
+```text
                         +--------------------+
                         |   InstructionMem   |
                    +--->| (1024 x 32-bit ROM)|----+
@@ -49,6 +55,7 @@ Hawkeye Merl implements a classic single-cycle microarchitecture. Instruction fe
                                            |  Write-Back  |
                                            | (to RegFile) |
                                            +--------------+
+```
 
 ---
 
@@ -104,10 +111,13 @@ The core implements the following RV32I base integer instructions:
 ---
 
 ## Repository Structure
+
+```text
 ├── build.sbt                  # SBT build configuration (Scala 2.12.13, Chisel 3.4.3)
 ├── build.sc                   # Mill build configuration
 ├── project/
 │   └── build.properties       # SBT launcher version
+├── RISCV Logisim.png          # Datapath circuit schematic diagram
 └── src/
     ├── main/
     │   ├── resources/
@@ -152,6 +162,7 @@ The core implements the following RV32I base integer instructions:
                 ├── TopTestAlu.scala
                 ├── TopTestFib.scala
                 └── TypeDecodetest.scala
+```
 
 ---
 
@@ -189,12 +200,12 @@ Hawkeye Merl includes unit and integration testbenches built with `chiseltest` a
 
 Execute the full test suite with SBT:
 
-
 sbt test
 
 
 To run a specific test suite:
 
+```bash
 # Run the Fibonacci program integration test
 sbt "testOnly Hawkeye.TopTestFib"
 
@@ -203,3 +214,12 @@ sbt "testOnly Hawkeye.TopTestAll"
 
 # Run the ALU unit test suite
 sbt "testOnly Hawkeye.ALUtest"
+
+
+---
+
+## Acknowledgments
+
+* **Institution**: Micro Electronics Research Lab (MERL), UIT University (UITU)
+* **Course Instructor**: Sir Talha Ahmed
+* **Course Context**: Research-oriented and hands-on computer architecture curriculum focusing on RISC-V digital design with Chisel/Scala.
