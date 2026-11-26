@@ -470,6 +470,7 @@ The cache test program is located at:
 `src/test/resources/cache_program.txt`
 
 ---
+**Test Status:** All unit and integration tests passed successfully, covering the single-cycle processor, pipelined processor, hazard detection, forwarding, direct-mapped cache, cache controller, and data memory.
 
 ## Getting Started
 
